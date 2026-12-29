@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    pageTitle: "Moxor Games — Home visual direction",
+    pageTitle: "Moxor Games — Channel Shift",
     skip: "Skip to content",
     homeLabel: "Moxor Games home",
     navLabel: "Primary navigation",
@@ -8,50 +8,49 @@ const translations = {
     footerNavLabel: "Footer navigation",
     languageLabel: "Language",
     socialLabel: "Social media",
+    catalogueLabel: "Moxor Games catalogue",
+    channelsLabel: "Game channels",
+    channels: "Channels",
     navGames: "Games",
     navAbout: "About",
     navPress: "Press",
     navSupport: "Support",
     menuOpen: "Menu",
     menuClose: "Close",
-    featured: "Featured game",
-    heroAssetNote: "Pending: local gameplay loop",
+    liveNow: "Live now",
+    availableNow: "Available now",
+    incoming: "Incoming transmission",
+    archiveSignal: "Archive signal",
     flyTagline: "Master the cosmic currents.",
-    flyCopy: "Ride shifting currents and find your flow in a compact cosmic arcade game.",
     flyDownloadLabel: "Download Fly-A-Wave",
     getItOn: "Get it on",
     downloadOn: "Download on the",
     gameDetails: "Game details",
-    exploreGames: "Explore games",
-    existingArt: "Existing art",
-    superAlt: "A lineup of Super Brainrot Z fighters",
+    scrollToTune: "Scroll to change channel",
     superCopy: "Choose a fighter. Every win moves them up the community ranking.",
     superDownloadLabel: "Super Brainrot Z downloads",
     ranking: "Community ranking",
-    comingSoon: "Coming soon",
     deadCopy: "Run, dodge the horde and collect the loot.",
-    deadStatus: "Approaching soft launch. No public download link yet.",
-    deadAlt: "A survivor running from a zombie horde in Dead Run",
-    gameplayPending: "Pending: gameplay captures",
+    comingSoon: "Coming soon",
     logicAlt: "Two investigators studying a safe in Logic Solving",
     logicCopy: "Crack the code and open the safe.",
     archived: "Archived",
     viewArchive: "View archive",
+    aboutTitle: "A solo indie studio behind every signal.",
     avatarLabel: "Creator illustration placeholder",
-    avatarPending: "Pending: creator illustration, 1600 × 1600",
-    aboutTitle: "A solo indie studio",
-    aboutLead: "Moxor Games is the solo indie studio of Maximiliano Cambiaso, based in Tigre, Buenos Aires, Argentina.",
-    aboutBody: "I make approachable games with a clear hook, expressive worlds and enough personality to stay with you after a short session.",
-    copyDraft: "Draft copy — pending approval",
+    avatarPending: "Creator illustration, 1600 × 1600",
+    aboutLead: "Moxor Games is my solo indie studio, based in Tigre, Buenos Aires, Argentina.",
+    aboutBody: "I create approachable games with a clear hook, expressive worlds and enough personality to stay with you after a short session.",
     pressTitle: "Press & media",
-    pressCopy: "Verified game facts, logos, screenshots, videos and studio information in one place.",
-    pressPending: "Press kit page — next wireframe",
+    pressCopy: "Verified facts, logos, screenshots and videos for every game.",
+    pressPending: "Press kit in progress",
     contactTitle: "Contact",
+    contactCopy: "For support, press and studio enquiries.",
     privacy: "Privacy",
-    prototypeLabel: "Visual direction v1 · review build"
+    prototypeLabel: "Channel Shift concept · review build"
   },
   es: {
-    pageTitle: "Moxor Games — Dirección visual de la home",
+    pageTitle: "Moxor Games — Channel Shift",
     skip: "Saltar al contenido",
     homeLabel: "Inicio de Moxor Games",
     navLabel: "Navegación principal",
@@ -59,57 +58,75 @@ const translations = {
     footerNavLabel: "Navegación del pie",
     languageLabel: "Idioma",
     socialLabel: "Redes sociales",
+    catalogueLabel: "Catálogo de Moxor Games",
+    channelsLabel: "Canales de juegos",
+    channels: "Canales",
     navGames: "Juegos",
     navAbout: "Acerca de",
     navPress: "Prensa",
     navSupport: "Soporte",
     menuOpen: "Menú",
     menuClose: "Cerrar",
-    featured: "Juego destacado",
-    heroAssetNote: "Pendiente: loop local de gameplay",
+    liveNow: "En vivo",
+    availableNow: "Disponible ahora",
+    incoming: "Transmisión entrante",
+    archiveSignal: "Señal de archivo",
     flyTagline: "Domina las corrientes cósmicas.",
-    flyCopy: "Recorre corrientes cambiantes y encuentra tu ritmo en un arcade cósmico compacto.",
     flyDownloadLabel: "Descargar Fly-A-Wave",
     getItOn: "Disponible en",
     downloadOn: "Descargar en",
     gameDetails: "Detalles del juego",
-    exploreGames: "Explorar juegos",
-    existingArt: "Arte existente",
-    superAlt: "Una formación de luchadores de Super Brainrot Z",
+    scrollToTune: "Desliza para cambiar de canal",
     superCopy: "Elige un luchador. Cada victoria lo hace subir en el ranking de la comunidad.",
     superDownloadLabel: "Descargas de Super Brainrot Z",
     ranking: "Ranking de la comunidad",
-    comingSoon: "Próximamente",
     deadCopy: "Corre, esquiva la horda y recoge el botín.",
-    deadStatus: "Cerca del soft launch. Todavía no hay un enlace público de descarga.",
-    deadAlt: "Un sobreviviente escapa de una horda de zombis en Dead Run",
-    gameplayPending: "Pendiente: capturas de gameplay",
+    comingSoon: "Próximamente",
     logicAlt: "Dos investigadores estudian una caja fuerte en Logic Solving",
     logicCopy: "Descubre el código y abre la caja fuerte.",
     archived: "Archivado",
     viewArchive: "Ver archivo",
+    aboutTitle: "Un estudio indie detrás de cada señal.",
     avatarLabel: "Placeholder de la ilustración del creador",
-    avatarPending: "Pendiente: ilustración del creador, 1600 × 1600",
-    aboutTitle: "Un estudio indie personal",
-    aboutLead: "Moxor Games es el estudio indie de Maximiliano Cambiaso, con base en Tigre, Buenos Aires, Argentina.",
+    avatarPending: "Ilustración del creador, 1600 × 1600",
+    aboutLead: "Moxor Games es mi estudio indie, con base en Tigre, Buenos Aires, Argentina.",
     aboutBody: "Creo juegos accesibles con una idea clara, mundos expresivos y suficiente personalidad para acompañarte después de una partida corta.",
-    copyDraft: "Copy preliminar — pendiente de aprobación",
     pressTitle: "Prensa y medios",
-    pressCopy: "Datos verificados, logos, capturas, videos e información del estudio en un solo lugar.",
-    pressPending: "Página de prensa — próximo wireframe",
+    pressCopy: "Datos verificados, logos, capturas y videos de cada juego.",
+    pressPending: "Kit de prensa en desarrollo",
     contactTitle: "Contacto",
+    contactCopy: "Para soporte, prensa y consultas sobre el estudio.",
     privacy: "Privacidad",
-    prototypeLabel: "Dirección visual v1 · versión para revisión"
+    prototypeLabel: "Concepto Channel Shift · versión para revisión"
   }
 };
 
 const languageButtons = [...document.querySelectorAll("[data-language]")];
 const menuButton = document.querySelector("[data-menu-button]");
 const mobileNav = document.querySelector("[data-mobile-nav]");
-const siteHeader = document.querySelector("[data-site-header]");
-const hero = document.querySelector(".hero");
+const channelScenes = [...document.querySelectorAll("[data-channel]")];
+const channelLinks = [...document.querySelectorAll("[data-channel-link]")];
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let activeLanguage = "en";
+let activeChannel = "fly";
 let lastFocusedElement = null;
+let tuningTimer = null;
+
+function getStoredLanguage() {
+  try {
+    return localStorage.getItem("moxor-channel-language");
+  } catch {
+    return null;
+  }
+}
+
+function storeLanguage(language) {
+  try {
+    localStorage.setItem("moxor-channel-language", language);
+  } catch {
+    // The prototype still works when storage is unavailable.
+  }
+}
 
 function browserLanguage() {
   return navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
@@ -146,11 +163,12 @@ function setLanguage(language, persist = true) {
     menuButton.querySelector("span").textContent = dictionary[key];
   }
 
-  if (persist) localStorage.setItem("moxor-wireframe-language", activeLanguage);
+  if (persist) storeLanguage(activeLanguage);
 }
 
 function setMenu(open) {
   if (!menuButton || !mobileNav) return;
+
   menuButton.setAttribute("aria-expanded", String(open));
   mobileNav.hidden = !open;
   document.body.classList.toggle("menu-open", open);
@@ -162,6 +180,26 @@ function setMenu(open) {
   } else if (lastFocusedElement) {
     lastFocusedElement.focus();
   }
+}
+
+function setActiveChannel(channel, animate = true) {
+  if (!channel || channel === activeChannel && animate) return;
+
+  activeChannel = channel;
+  channelLinks.forEach((link) => {
+    if (link.dataset.channelLink === channel) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
+
+  if (!animate || reducedMotion.matches) return;
+  const activeScene = channelScenes.find((scene) => scene.dataset.channel === channel);
+  if (!activeScene) return;
+
+  clearTimeout(tuningTimer);
+  channelScenes.forEach((scene) => scene.classList.remove("is-tuning"));
+  void activeScene.offsetWidth;
+  activeScene.classList.add("is-tuning");
+  tuningTimer = window.setTimeout(() => activeScene.classList.remove("is-tuning"), 340);
 }
 
 languageButtons.forEach((button) => {
@@ -196,20 +234,32 @@ document.addEventListener("keydown", (event) => {
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth >= 1024 && menuButton?.getAttribute("aria-expanded") === "true") {
-    setMenu(false);
-  }
+  if (window.innerWidth >= 1024 && menuButton?.getAttribute("aria-expanded") === "true") setMenu(false);
 });
 
-if ("IntersectionObserver" in window && hero && siteHeader) {
-  const heroObserver = new IntersectionObserver(
-    ([entry]) => siteHeader.classList.toggle("is-solid", !entry.isIntersecting),
-    { rootMargin: `-${siteHeader.offsetHeight}px 0px 0px 0px`, threshold: 0.05 }
+if ("IntersectionObserver" in window) {
+  const visibleChannels = new Set();
+  const channelObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const channel = entry.target.dataset.channel;
+        if (entry.isIntersecting) visibleChannels.add(channel);
+        else visibleChannels.delete(channel);
+      });
+
+      const nextChannel = channelScenes
+        .map((scene) => scene.dataset.channel)
+        .filter((channel) => visibleChannels.has(channel))
+        .at(-1);
+
+      if (nextChannel) setActiveChannel(nextChannel);
+    },
+    { threshold: 0.35 }
   );
-  heroObserver.observe(hero);
+
+  channelScenes.forEach((scene) => channelObserver.observe(scene));
 }
 
 document.querySelector("[data-current-year]").textContent = new Date().getFullYear();
-
-const storedLanguage = localStorage.getItem("moxor-wireframe-language");
-setLanguage(storedLanguage || browserLanguage(), false);
+setLanguage(getStoredLanguage() || browserLanguage(), false);
+setActiveChannel("fly", false);
